@@ -20,6 +20,10 @@ Your support helps maintain and improve this tool for everyone. Thank you! 🙏
 
 ---
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/louis030195-gptzero-mcp).
+
 ## Features
 
 - 🤖 Detect AI-generated text with confidence scores
